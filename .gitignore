@@ -1,0 +1,5 @@
+.env
+allan_automated_sentinel/
+data/*.db
+__pycache__/
+.DS_Store
